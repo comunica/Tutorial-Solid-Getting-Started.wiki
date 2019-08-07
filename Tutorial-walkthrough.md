@@ -37,7 +37,19 @@ After registering, you will obtain a *data pod* and a *WebID*.
 * **Data pod** location: `https://<username>.inrupt.net` or `https://<username>.solid.community`
 * **WebID** location: `https://<username>.inrupt.net/profile/card#me` or `https://<username>.solid.community/profile/card#me`
 
+These pages should looks something like this:
 
+**Pod overview:**
+![Pod](https://raw.githubusercontent.com/comunica/Tutorial-Solid-Getting-Started/master/screenshots/pod.png)
+
+**WebID overview:**
+![WebID](https://raw.githubusercontent.com/comunica/Tutorial-Solid-Getting-Started/master/screenshots/webid.png)
+
+#### 1.3. Logging in
+
+When visiting your data pod or WebID, you will see a _Log in_ button. After clicking it, a popup will open that asks for an _identity provider_. This allows you to choose _where_ your WebID is located. As the current host is our identity provider, it will be shown as default identity provider, as something like `<username>.inrupt.net` or `<username>.solid.community`. After selecting the identity provider, you will be redirected to that provider, which will promt you for the username and password that you just registered with. Once your details are entered successfully, you will be logged in.
+
+Note that you can log in with your WebID on other people's pods and profiles as well. By default, you will only be permitted to modify things in your own pod, unless other people give explicit permissions to you. How this can be done will be explained later in this tutorial.
 
 ### 2. Data browser overview
 
