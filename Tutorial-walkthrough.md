@@ -34,8 +34,8 @@ You can leave the _External WebID_ field empty. This field can be used if you al
 
 After registering, you will obtain a *data pod* and a *WebID*.
 
-Your **data pod** will be located at either `https://<username>.inrupt.net` or `https://<username>.solid.community`.
-Your **WebID** will be located at either `https://<username>.inrupt.net/profile/card#me` or `https://<username>.solid.community/profile/card#me`.
+* **Data pod** location: `https://<username>.inrupt.net` or `https://<username>.solid.community`
+* **WebID** location: `https://<username>.inrupt.net/profile/card#me` or `https://<username>.solid.community/profile/card#me`
 
 
 
