@@ -4,6 +4,8 @@ This tutorial will cover Solid data pod usage.
 
 Based on https://github.com/solid/userguide.
 
+All information in this document is based on [Node Solid Server](https://github.com/solid/node-solid-server) release 5.1.x. Things might be different in future releases, and in different Solid implementations.
+
 ## Requirements
 
 You will need the following to follow this tutorial:
