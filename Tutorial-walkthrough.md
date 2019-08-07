@@ -71,9 +71,18 @@ Next, we are going to look at a few of these panes in more detail.
 
 When visiting your profile (`https://<username>.inrupt.net/profile/card#me` or `https://<username>.solid.community/profile/card#me`), and after logging in, you will see a form to update your personal information.
 
-Like most panes in mashlib, data is automatically saved when the form is updated, and things can be added through drag-and-drop.
+Like most panes in mashlib, data is automatically saved when the form is updated, and things can be added through drag-and-drop. Furthermore, mashlib will add several panes to your profile, which can be opened by hovering over the top of your page. The most notable panes are the following:
 
-For example, try updating your basic information and your profile picture (by dragging an image in from your file system).
+![Profile panes](https://raw.githubusercontent.com/comunica/Tutorial-Solid-Getting-Started/master/screenshots/profile_panes.png)
+
+* Profile: A profile viewer, and editor for basic information
+* Friends: A friends editor.
+* Source: A raw Turtle-based editor.
+* About: A human-readable version of all RDF in your profile.
+* Editor: A detailed profile editor.
+* Apps: Managment for application permissions.
+
+For example, try updating your basic information and your profile picture (by dragging an image in from your file system). And try adding some friends by dragging in WebID URLs.
 
 #### 2.2. Chat
 
