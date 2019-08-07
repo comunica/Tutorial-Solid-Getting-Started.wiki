@@ -69,7 +69,11 @@ Next, we are going to look at a few of these panes in more detail.
 
 #### 2.1. Profile
 
-TODO
+When visiting your profile (`https://<username>.inrupt.net/profile/card#me` or `https://<username>.solid.community/profile/card#me`), and after logging in, you will see a form to update your personal information.
+
+Like most panes in mashlib, data is automatically saved when the form is updated, and things can be added through drag-and-drop.
+
+For example, try updating your basic information and your profile picture (by dragging an image in from your file system).
 
 #### 2.2. Chat
 
@@ -81,4 +85,4 @@ TODO: create an RDF file and share it.
 
 ### 4. Using Solid apps
 
-TODO: https://generator.inrupt.com/welcome, dokieli
+TODO: https://generator.inrupt.com/welcome, dokieli, https://github.com/solid/solid-apps
