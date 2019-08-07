@@ -52,7 +52,20 @@ Note that you can log in with your WebID on other people's pods and profiles as 
 
 ### 2. Data browser overview
 
-TODO: explain mashlib: https://github.com/linkeddata/mashlib
+First and foremost, Solid servers offer Linked Data-aware storage, aimed at _machines_, so that this data can be used in applications. Node Solid Server goes a step further, and offers _human-readable_ access to data in pods. It does this using [*mashlib*](https://github.com/linkeddata/mashlib), a client-side data mashup library that is compatible with Solid.
+
+What Mashlib essentially does is, it exposes human-readable access to all files in a pod. It offers many convenience features, such as an online editor and a permissions editor.
+
+Next to that, Mashlib is also a modular platform for plugging in specific _panes_, which are small applications that can be used on your data. By default, Node Solid Server loads all panes from the [solid-panes](https://github.com/solid/solid-panes) repository. The most notable panes are:
+
+* Profile: A WebID profile viewer and editor.
+* Chat: A multi-user chat application.
+* Contacts: A contacts book.
+* Dokieli: Editor for scholarly documents.
+* Scratchpad: A notebook.
+* Meeting: An agenda.
+
+Next, we are going to look at a few of these panes in more detail.
 
 #### 2.1. Profile
 
