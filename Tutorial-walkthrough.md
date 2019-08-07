@@ -39,18 +39,8 @@ After registering, you will obtain a *data pod* and a *WebID*.
 
 These pages should looks something like this:
 
-
-***
-
-**Pod overview:**
 ![Pod](https://raw.githubusercontent.com/comunica/Tutorial-Solid-Getting-Started/master/screenshots/pod.png)
-
-***
-
-**WebID overview:**
 ![WebID](https://raw.githubusercontent.com/comunica/Tutorial-Solid-Getting-Started/master/screenshots/webid.png)
-
-***
 
 #### 1.3. Logging in
 
