@@ -161,6 +161,8 @@ When clicking on the _Set specific sharing for this file_ button, an `.acl` file
 
 Like most panes, this sharing pane uses a drag-and-drop interface. This allows you to drag WebIDs to other modes of access, or drag in URLs for other WebIDs. For now, try dragging _Everyone_ to _Editors_ to allow everyone to _Read_ and _Write_ by default. Depending on the use case, other modes of access may be more useful. For example, the _Posters_ group may be more valuable for a chat application, while the _Submitters_ group may be more useful for an e-mail-like inbox.
 
+![Control file](https://raw.githubusercontent.com/comunica/Tutorial-Solid-Getting-Started/master/screenshots/control_file.png)
+
 #### 3.5. Delete
 
 TODO
