@@ -138,6 +138,22 @@ where all links are clickable.
 
 #### 3.4. Control
 
+Since our file was created inside the `/public` folder, the permissions for this file are inheritted from this folder, which allows anyone to view this file, even when they are not logged in.
+
+These permissions are handled using `<filename>.acl` (access control list) files, which follow the [WAC specification](http://solid.github.io/web-access-control-spec/). In summary, WAC allows agents (referred by WebID) to be linked to certain [modes of access](http://solid.github.io/web-access-control-spec/#modes-of-access). At the time of writing, WAC supports the following modes:
+* Read: HTTP `GET` and `HEAD` requests.
+* Write: HTTP `PUT`, `POST`, `PATCH` and `DELETE` requests.
+* Append: Append-only variant of _Write_.
+* Control: Read and Write permissions to the `.acl` file itself.
+
+For example, let's view the contents of our WAC file by appending `.acl` to our URL. (`https://<username>.inrupt.net/public/file.ttl.acl` or `https://<username>.solid.community/public/file.ttl.acl`)
+In here, you can see that you have _read_, _write_, and _control_ rights, and everyone else has _read_ rights.
+
+In most cases, you won't have to edit these `.acl` files manually.
+Inside the sharing pane, you
+
+#### 3.5. Delete
+
 TODO
 
 ### 4. Using Solid apps
