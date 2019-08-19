@@ -84,9 +84,20 @@ Like most panes in mashlib, data is automatically saved when the form is updated
 
 For example, try updating your basic information and your profile picture (by dragging an image in from your file system). And try adding some friends by dragging in WebID URLs.
 
-#### 2.2. Chat (or something else)
+#### 2.2. Notepad
 
-TODO
+The notepad is a pane that allows you to quickly scribble down some notes, such as a groceries list.
+Based on Solid's sharing capabilities, you can allow other people to read and/or write to this note.
+
+Let's try creating such a notepad for our groceries inside our public folder (`https://<username>.inrupt.net/public` or `https://<username>.solid.community/public`).
+
+![Create notepad](https://raw.githubusercontent.com/comunica/Tutorial-Solid-Getting-Started/master/screenshots/notepad_pane_create.png)
+
+Now, you can add notes to this file. Lines will automatically be saved.
+
+![Use notepad](https://raw.githubusercontent.com/comunica/Tutorial-Solid-Getting-Started/master/screenshots/notepad_pane_use.png)
+
+Since this file is part of your public folder, everyone will be able to read this file by default. Try this out visiting someone else's notepad, such as https://rubensworks2.inrupt.net/public/groceries/. You can edit these permissions to allow other people to edit this file, which will be explained later in this tutorial.
 
 ### 3. Sharing a document
 
@@ -173,4 +184,4 @@ After confirming, the file (and its optional `.acl` file) will be removed.
 
 ### 4. Using Solid apps
 
-TODO: https://generator.inrupt.com/welcome, dokieli, https://github.com/solid/solid-apps
+TODO: chat, https://generator.inrupt.com/welcome, dokieli, https://github.com/solid/solid-apps
