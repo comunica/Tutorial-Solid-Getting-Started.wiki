@@ -84,13 +84,53 @@ Like most panes in mashlib, data is automatically saved when the form is updated
 
 For example, try updating your basic information and your profile picture (by dragging an image in from your file system). And try adding some friends by dragging in WebID URLs.
 
-#### 2.2. Chat
+#### 2.2. Chat (or something else)
 
 TODO
 
 ### 3. Sharing a document
 
-TODO: create an RDF file and share it.
+In this step, we are going to create a raw RDF file, and tweak its permissions a bit to allow anyone to append triples to this file.
+
+#### 3.1. Create
+
+We are going to create this file in our `/public` folder, which will allow everyone to read our file by default.
+For this, navigate to your `/public` folder (`https://<username>.inrupt.net/public` or `https://<username>.solid.community/public`), click the green `+` symbol, followed by the `</>` symbol (indicates a raw file). You can give the file any name you want, we are going to use `file.ttl`.
+
+![Create file](https://raw.githubusercontent.com/comunica/Tutorial-Solid-Getting-Started/master/screenshots/create_file.png)
+
+#### 3.2. Update
+
+As the Node Solid Server is a [Linked Data Platform](https://www.w3.org/TR/ldp/), it will automatically recognize RDF files, and enable additional things with them, such as file validation and enchanced viewing.
+
+For example, try editing the file (click the pencil icon) by entering an invalid Turtle string, such as `...`. When saving (click the checkmark symbol), you should see a syntax error.
+
+Instead of invalid content, let's try to insert something more valuable, such as:
+```turtle
+@base <http://example.org/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix rel: <http://www.perceive.net/schemas/relationship/> .
+
+<#green-goblin>
+    rel:enemyOf <#spiderman> ;
+    a foaf:Person ;    # in the context of the Marvel universe
+    foaf:name "Green Goblin" .
+
+<#spiderman>
+    rel:enemyOf <#green-goblin> ;
+    a foaf:Person ;
+    foaf:name "Spiderman", "Человек-паук"@ru .
+```
+
+#### 3.3. Read
+
+TODO
+
+#### 3.4. Control
+
+TODO
 
 ### 4. Using Solid apps
 
