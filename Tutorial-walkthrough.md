@@ -147,6 +147,12 @@ where all links are clickable.
 
 ![Read file](https://raw.githubusercontent.com/comunica/Tutorial-Solid-Getting-Started/master/screenshots/read_file.png)
 
+Note that Node Solid Server supports content-negotiation on RDF files. As such, you can request this file in other RDF serializations by executing the following commands:
+```bash
+$ curl -H 'Accept: text/turtle' https://rubensworks2.inrupt.net/public/file.ttl
+$ curl -H 'Accept: application/ld+json' https://rubensworks2.inrupt.net/public/file.ttl
+```
+
 #### 3.4. Control
 
 ##### 3.4.1. WAC
