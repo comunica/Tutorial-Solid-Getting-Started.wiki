@@ -165,7 +165,11 @@ Like most panes, this sharing pane uses a drag-and-drop interface. This allows y
 
 #### 3.5. Delete
 
-TODO
+Finally, the settings pane allows you to delete files from the gui.
+If you have the proper permissions (Write), you will be able to press red removal button.
+After confirming, the file (and its optional `.acl` file) will be removed.
+
+![Delete file](https://raw.githubusercontent.com/comunica/Tutorial-Solid-Getting-Started/master/screenshots/delete_file.png)
 
 ### 4. Using Solid apps
 
