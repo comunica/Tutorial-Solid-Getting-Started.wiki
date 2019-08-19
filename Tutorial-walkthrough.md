@@ -124,9 +124,17 @@ Instead of invalid content, let's try to insert something more valuable, such as
     foaf:name "Spiderman", "Человек-паук"@ru .
 ```
 
+Note that other RDF serializations such as RDF/XML and JSON-LD are also supported.
+
 #### 3.3. Read
 
-TODO
+If you now refresh the page after updating the file with valid Turtle contents,
+you should see some additional panes.
+
+The first pane will show you a human-readable version of the triples in our document,
+where all links are clickable.
+
+![Read file](https://raw.githubusercontent.com/comunica/Tutorial-Solid-Getting-Started/master/screenshots/read_file.png)
 
 #### 3.4. Control
 
