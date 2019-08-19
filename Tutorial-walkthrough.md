@@ -138,6 +138,8 @@ where all links are clickable.
 
 #### 3.4. Control
 
+##### 3.4.1. WAC
+
 Since our file was created inside the `/public` folder, the permissions for this file are inheritted from this folder, which allows anyone to view this file, even when they are not logged in.
 
 These permissions are handled using `<filename>.acl` (access control list) files, which follow the [WAC specification](http://solid.github.io/web-access-control-spec/). In summary, WAC allows agents (referred by WebID) to be linked to certain [modes of access](http://solid.github.io/web-access-control-spec/#modes-of-access). At the time of writing, WAC supports the following modes:
@@ -146,11 +148,18 @@ These permissions are handled using `<filename>.acl` (access control list) files
 * Append: Append-only variant of _Write_.
 * Control: Read and Write permissions to the `.acl` file itself.
 
-For example, let's view the contents of our WAC file by appending `.acl` to our URL. (`https://<username>.inrupt.net/public/file.ttl.acl` or `https://<username>.solid.community/public/file.ttl.acl`)
+For example, let's view the WAC file our public folder by appending `.acl` to our URL. (`https://<username>.inrupt.net/public/.acl` or `https://<username>.solid.community/public/.acl`)
 In here, you can see that you have _read_, _write_, and _control_ rights, and everyone else has _read_ rights.
 
+##### 3.4.2. Usage
+
 In most cases, you won't have to edit these `.acl` files manually.
-Inside the sharing pane, you
+If we go back to our file (`https://<username>.inrupt.net/public/file.ttl` or `https://<username>.solid.community/public/file.ttl`), you will see a briefcase symbol that will open a sharing pane, which allows you to edit WAC files via a GUI.
+
+By default, our file has no dedicated `.acl` file, and inherits permissions from the folder above.
+When clicking on the _Set specific sharing for this file_ button, an `.acl` file will be created with the default settings, and you will now be able to edit them.
+
+Like most panes, this sharing pane uses a drag-and-drop interface. This allows you to drag WebIDs to other modes of access, or drag in URLs for other WebIDs. For now, try dragging _Everyone_ to _Editors_ to allow everyone to _Read_ and _Write_ by default. Depending on the use case, other modes of access may be more useful. For example, the _Posters_ group may be more valuable for a chat application, while the _Submitters_ group may be more useful for an e-mail-like inbox.
 
 #### 3.5. Delete
 
