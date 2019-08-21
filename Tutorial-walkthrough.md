@@ -1,6 +1,6 @@
 This is a tutorial on how to get started with [Solid](https://solid.inrupt.com/).
 
-This tutorial will cover Solid data pod usage.
+This tutorial will cover the basics around Solid data pod and application usage.
 
 Based on https://github.com/solid/userguide.
 
