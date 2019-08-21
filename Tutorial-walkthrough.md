@@ -188,6 +188,24 @@ After confirming, the file (and its optional `.acl` file) will be removed.
 
 ![Delete file](https://raw.githubusercontent.com/comunica/Tutorial-Solid-Getting-Started/master/screenshots/delete_file.png)
 
+#### 3.6. Trusting Web Apps
+
+A recent addition to the WAC is the ability to [give explicit permissions to applications](https://github.com/solid/web-access-control-spec#adding-trusted-web-apps) you are using.
+By default, applications will never be able to do more than you can,
+but this feature allows you to specify more fine-grained permissions per application.
+These permissions can be changed or revoked at any time.
+
+While this information is also contained in `.acl` files,
+the Node Solid Server offers a more convenient GUI to manage this.
+
+When you start using a new Solid application, your WebID provider will prompt you once with a permissions dialog like the following:
+
+![New app dialog](https://raw.githubusercontent.com/comunica/Tutorial-Solid-Getting-Started/master/screenshots/newapp_permissions.png)
+
+Afterwards, you can alter the permissions for all your apps from your data pod:
+
+![Edit app permissions]https://raw.githubusercontent.com/comunica/Tutorial-Solid-Getting-Started/master/screenshots/permissions.png)
+
 ### 4. Using Solid apps
 
 TODO: chat, https://generator.inrupt.com/welcome, dokieli, https://github.com/solid/solid-apps
