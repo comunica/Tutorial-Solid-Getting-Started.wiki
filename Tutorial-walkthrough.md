@@ -190,7 +190,7 @@ After confirming, the file (and its optional `.acl` file) will be removed.
 
 #### 3.6. Trusting Web Apps
 
-A recent addition to the WAC is the ability to [give explicit permissions to applications](https://github.com/solid/web-access-control-spec#adding-trusted-web-apps) you are using.
+A recent addition to the WAC spec is the ability to [give explicit permissions to applications](https://github.com/solid/web-access-control-spec#adding-trusted-web-apps) you are using.
 By default, applications will never be able to do more than you can,
 but this feature allows you to specify more fine-grained permissions per application.
 These permissions can be changed or revoked at any time.
