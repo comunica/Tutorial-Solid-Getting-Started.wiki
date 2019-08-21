@@ -2,9 +2,9 @@ This is a tutorial on how to get started with [Solid](https://solid.inrupt.com/)
 
 This tutorial will cover the basics around Solid data pod and application usage.
 
-Based on https://github.com/solid/userguide.
+_All information in this document is based on [Node Solid Server](https://github.com/solid/node-solid-server) release 5.1.x. Things might be different in future releases, and in different Solid implementations._
 
-All information in this document is based on [Node Solid Server](https://github.com/solid/node-solid-server) release 5.1.x. Things might be different in future releases, and in different Solid implementations.
+_This tutorial was inspired by https://github.com/solid/userguide._
 
 ## Requirements
 
