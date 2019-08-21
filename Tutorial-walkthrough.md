@@ -204,7 +204,7 @@ When you start using a new Solid application, your WebID provider will prompt yo
 
 Afterwards, you can alter the permissions for all your apps from your data pod:
 
-![Edit app permissions]https://raw.githubusercontent.com/comunica/Tutorial-Solid-Getting-Started/master/screenshots/permissions.png)
+![Edit app permissions](https://raw.githubusercontent.com/comunica/Tutorial-Solid-Getting-Started/master/screenshots/permissions.png)
 
 ### 4. Using Solid apps
 
