@@ -14,10 +14,10 @@ You will need the following to follow this tutorial:
 
 ## Steps
 
-1. Creating a Solid account
-2. Data browser overview
-3. Sharing a document
-4. Using Solid apps
+1. [Creating a Solid account](#1-creating-a-solid-account)
+2. [Data browser overview](#2-data-browser-overview)
+3. [Sharing a document](#3-sharing-a-document)
+4. [Using Solid apps](#4-using-solid-apps)
 
 ### 1. Creating a Solid account
 
