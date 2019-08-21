@@ -208,4 +208,11 @@ Afterwards, you can alter the permissions for all your apps from your data pod:
 
 ### 4. Using Solid apps
 
+#### 4.1. Solid Filemanager
+
+https://otto-aa.github.io/solid-filemanager/ is a simple Web-based filemanager for you Solid data pod.
+It is a great example of the capabilities of Solid apps, where the data resides in your pod, and the application simply uses that data.
+
+This application can be used to view public data, for accessing private data or editing/creating files you need to log in.
+
 TODO: chat, https://generator.inrupt.com/welcome, dokieli, https://github.com/solid/solid-apps
