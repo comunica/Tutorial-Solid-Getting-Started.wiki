@@ -224,4 +224,6 @@ https://pheyvaer.github.io/solid-chess/ is a Solid-based multiplayer-enabled che
 It allows you to invite your friends to a chess game, and play in real-time or non-real-time.
 It uses notifications and WebRTC to support the turns.
 
-TODO: chat, https://generator.inrupt.com/welcome, dokieli, https://github.com/solid/solid-apps
+#### 4.3. More examples
+
+A list is being maintained of all Solid apps: https://github.com/solid/solid-apps
