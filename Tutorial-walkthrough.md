@@ -182,6 +182,8 @@ Like most panes, this sharing pane uses a drag-and-drop interface. This allows y
 
 #### 3.5. Delete
 
+**A recent update in Node Solid Server removed the deletion feature from the Web UI. Files can now only be changed through `DELETE` requests.**
+
 Finally, the settings pane allows you to delete files from the gui.
 If you have the proper permissions (Write), you will be able to press red removal button.
 After confirming, the file (and its optional `.acl` file) will be removed.
